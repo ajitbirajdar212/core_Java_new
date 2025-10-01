@@ -1,6 +1,6 @@
 package abstraction;
 
-public  abstract class Student {
+public  abstract class Student extends Employee implements Test{
     void study(){
 
     }
