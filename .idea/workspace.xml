@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="34f87148-9f31-43fd-a586-9ea0a5a82b41" name="Changes" comment="" />
+    <list default="true" id="34f87148-9f31-43fd-a586-9ea0a5a82b41" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -51,10 +53,12 @@
     "Application.CollegeProgram.executor": "Run",
     "Application.CompanyDetails.executor": "Run",
     "Application.CompareFloats.executor": "Run",
+    "Application.Constructor.Main.executor": "Run",
     "Application.ConstructorDemo.executor": "Run",
     "Application.CopyArrayElementsFromOtherArray.executor": "Run",
     "Application.Countdigits.executor": "Run",
     "Application.DecrementOperator.executor": "Run",
+    "Application.Demo.executor": "Run",
     "Application.Divison.executor": "Run",
     "Application.Dog.executor": "Run",
     "Application.DriveOrNotDrive.executor": "Run",
@@ -86,6 +90,7 @@
     "Application.LogicalOperators.executor": "Run",
     "Application.LoopsOfTheSum.executor": "Run",
     "Application.Main.executor": "Debug",
+    "Application.MethodsString.executor": "Run",
     "Application.MoreOnMethodsCalling.executor": "Run",
     "Application.MultiLevelInheritance.executor": "Run",
     "Application.MultiLevelInheritanceExample.executor": "Run",
@@ -139,7 +144,7 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "feature-branch",
+    "git-widget-placeholder": "main",
     "onboarding.tips.debug.path": "C:/Users/Jagdish/IdeaProjects/Java/src/Main.java",
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.0",
@@ -147,7 +152,7 @@
     "settings.editor.selected.configurable": "preferences.lookFeel"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.BankApp">
+  <component name="RunManager" selected="Application.MethodsString">
     <configuration name="BankApp" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Encapsulation.BankApp" />
       <module name="Java" />
@@ -161,12 +166,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="InterfaceRule (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Interface.InterfaceRule" />
+    <configuration name="Constructor.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Constructor.Main" />
       <module name="Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Interface.*" />
+          <option name="PATTERN" value="Constructor.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -174,12 +179,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="InterfaceRule" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Interface.InterfaceRule" />
+    <configuration name="Demo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PractisePrograms.Demo" />
       <module name="Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Interface.*" />
+          <option name="PATTERN" value="PractisePrograms.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -187,12 +192,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Encapsulation.Main" />
+    <configuration name="MethodsString" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="StringExample.MethodsString" />
       <module name="Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Encapsulation.*" />
+          <option name="PATTERN" value="StringExample.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -200,12 +205,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Operation" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="OverloadExample.Operation" />
+    <configuration name="Test" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="StringExample.Test" />
       <module name="Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="OverloadExample.*" />
+          <option name="PATTERN" value="StringExample.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -215,11 +220,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.MethodsString" />
+        <item itemvalue="Application.Test" />
+        <item itemvalue="Application.Demo" />
+        <item itemvalue="Application.Constructor.Main" />
         <item itemvalue="Application.BankApp" />
-        <item itemvalue="Application.Main" />
-        <item itemvalue="Application.InterfaceRule (1)" />
-        <item itemvalue="Application.InterfaceRule" />
-        <item itemvalue="Application.Operation" />
       </list>
     </recent_temporary>
   </component>
