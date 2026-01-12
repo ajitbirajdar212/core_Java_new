@@ -25,7 +25,7 @@ public class MainApp1 {
         car.displayTyres();
         car.start();
 
-        Scooter scooter = new Scooter();
+        Scooty scooter = new Scooty();
 
 
     }

@@ -6,6 +6,9 @@
   <component name="ChangeListManager">
     <list default="true" id="34f87148-9f31-43fd-a586-9ea0a5a82b41" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java/abstraction/MainApp1.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Java/abstraction/MainApp1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java/abstraction/Test.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Java/abstraction/Test.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/abstraction/MainApp1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/abstraction/MainApp1.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,28 +39,46 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.A.executor": "Run",
+    "Application.Abc.executor": "Run",
     "Application.Addition.executor": "Debug",
     "Application.Ajit.executor": "Run",
     "Application.App.executor": "Run",
     "Application.AreaOfCircle.executor": "Run",
     "Application.ArrayAddition.executor": "Run",
     "Application.ArrayAverage.executor": "Run",
+    "Application.ArrayListDemo.executor": "Run",
+    "Application.ArrayListDemo1.executor": "Run",
     "Application.AscendingOrder.executor": "Run",
     "Application.AsciiNumber.executor": "Run",
+    "Application.B (1).executor": "Run",
     "Application.B.executor": "Run",
+    "Application.Bank.executor": "Run",
+    "Application.BankApp (1).executor": "Run",
+    "Application.BankApp (2).executor": "Run",
     "Application.BankApp.executor": "Run",
+    "Application.BankSystem.executor": "Run",
     "Application.Car.executor": "Run",
     "Application.CheckLeapYear.executor": "Run",
     "Application.CheckPrimeNum2.executor": "Run",
     "Application.CheckPrimeNumbers.executor": "Run",
+    "Application.CollectionDemo.executor": "Run",
+    "Application.CollectionDemo1.executor": "Run",
+    "Application.CollectionsDemo2.executor": "Run",
     "Application.CollegeProgram.executor": "Run",
+    "Application.Company (1).executor": "Run",
+    "Application.Company.executor": "Run",
     "Application.CompanyDetails.executor": "Run",
     "Application.CompareFloats.executor": "Run",
     "Application.CompareWithCharSequence.executor": "Run",
     "Application.Constructor.Main.executor": "Run",
     "Application.ConstructorDemo.executor": "Run",
     "Application.CopyArrayElementsFromOtherArray.executor": "Run",
+    "Application.CountOfAllChar.executor": "Run",
     "Application.Countdigits.executor": "Run",
+    "Application.CustomArrayList.executor": "Run",
+    "Application.CustomArrayList1.executor": "Run",
+    "Application.DeadlockExample.executor": "Run",
     "Application.DecrementOperator.executor": "Run",
     "Application.Demo.executor": "Run",
     "Application.Divison.executor": "Run",
@@ -67,8 +88,12 @@
     "Application.Employee.executor": "Run",
     "Application.EvenOdd1.executor": "Run",
     "Application.EvenOrOdd.executor": "Run",
+    "Application.Example.executor": "Run",
     "Application.Example1.executor": "Run",
     "Application.FactorialNumber.executor": "Run",
+    "Application.FileDemo.executor": "Run",
+    "Application.FileDemo1.executor": "Run",
+    "Application.FindCountOfAllChar.executor": "Run",
     "Application.FirstOperatorProgram.executor": "Run",
     "Application.ForLoopTable.executor": "Run",
     "Application.ForLoops1to100Num.executor": "Run",
@@ -86,22 +111,27 @@
     "Application.InterfaceRule.executor": "Run",
     "Application.IntroToConstructor.executor": "Run",
     "Application.IntroToIfStatement.executor": "Run",
+    "Application.ItrDemo.executor": "Run",
     "Application.JavaDeveloper.executor": "Run",
     "Application.LargeThreeNum.executor": "Run",
     "Application.LargestAndSmallestNum.executor": "Run",
     "Application.LargestNumber.executor": "Run",
+    "Application.ListItrDemo.executor": "Run",
     "Application.LogicalOperators.executor": "Run",
     "Application.LoopsOfTheSum.executor": "Run",
-    "Application.Main.executor": "Debug",
+    "Application.Main.executor": "Run",
     "Application.MethodsString.executor": "Run",
     "Application.MoreOnMethodsCalling.executor": "Run",
     "Application.MultiLevelInheritance.executor": "Run",
     "Application.MultiLevelInheritanceExample.executor": "Run",
+    "Application.MyClass.executor": "Run",
     "Application.NaturalNumbersSum.executor": "Run",
+    "Application.NumericPattern.executor": "Run",
     "Application.OOPS1.executor": "Run",
     "Application.Oops2.executor": "Run",
     "Application.Operation.executor": "Run",
     "Application.OperatorDemo.executor": "Run",
+    "Application.OverridingExample.Test.executor": "Run",
     "Application.OverridingExample.executor": "Run",
     "Application.PalindromeString.executor": "Run",
     "Application.Percentage.executor": "Run",
@@ -118,6 +148,10 @@
     "Application.RemoveDuplicates.executor": "Run",
     "Application.ReverseNumber.executor": "Run",
     "Application.ReverseString.executor": "Run",
+    "Application.ReverseStringExample.executor": "Run",
+    "Application.ReverseTrangle.executor": "Run",
+    "Application.School.executor": "Run",
+    "Application.Scooty.executor": "Run",
     "Application.ShapeTest.executor": "Run",
     "Application.SimpleExample.executor": "Run",
     "Application.SingleInheritance.executor": "Run",
@@ -126,7 +160,12 @@
     "Application.Son.executor": "Run",
     "Application.SortArrayDescending.executor": "Run",
     "Application.SortArrayElements.executor": "Run",
+    "Application.Square.executor": "Run",
+    "Application.StringBuffer.executor": "Run",
+    "Application.StringBufferDemo.executor": "Run",
     "Application.StringFromArray.executor": "Run",
+    "Application.StringMethods.executor": "Run",
+    "Application.Student.executor": "Run",
     "Application.StudentDetails.executor": "Run",
     "Application.SubString.executor": "Run",
     "Application.SumOfAllElementsOfArray.executor": "Run",
@@ -138,18 +177,25 @@
     "Application.Test1.executor": "Run",
     "Application.Test2.executor": "Run",
     "Application.Test3.executor": "Run",
+    "Application.Test4.executor": "Run",
     "Application.TestSingleInheritance.executor": "Run",
     "Application.TestSuper.executor": "Run",
     "Application.ThisAndSuper (1).executor": "Run",
     "Application.ThisAndSuper.executor": "Run",
+    "Application.ThreadOp.executor": "Run",
+    "Application.Trangle.executor": "Run",
+    "Application.Trangle1.executor": "Run",
     "Application.TravelExample.executor": "Run",
     "Application.TypesOfConstructors.executor": "Run",
     "Application.UnicodePointsRangeCount.executor": "Run",
     "Application.VariableWideningNarrowing.executor": "Run",
     "Application.WhileLoopLargestNum.executor": "Run",
     "Application.WhileLoopsOddNum.executor": "Run",
+    "Application.WriteDataIntoFile.executor": "Run",
     "Application.Y.executor": "Run",
+    "Application.Zoology.executor": "Run",
     "Application.child.executor": "Run",
+    "Application.main.executor": "Run",
     "Application.test.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -162,9 +208,40 @@
     "settings.editor.selected.configurable": "preferences.lookFeel"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.RemoveDuplicates">
-    <configuration name="PalindromeString" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="StringExample.PalindromeString" />
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="Exception" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.ReverseStringExample">
+    <configuration name="Abc" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PolyMorphism.Abc" />
+      <module name="Java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="PolyMorphism.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Collection.Main" />
+      <module name="Java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Collection.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ReverseStringExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="StringExample.ReverseStringExample" />
       <module name="Java" />
       <extension name="coverage">
         <pattern>
@@ -176,8 +253,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="RemoveDuplicates" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="StringExample.RemoveDuplicates" />
+    <configuration name="StringBuffer" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="StringExample.StringBuffer" />
       <module name="Java" />
       <extension name="coverage">
         <pattern>
@@ -189,34 +266,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ReverseString" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="StringExample.ReverseString" />
-      <module name="Java" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="StringExample.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Test1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="StringExample.Test1" />
-      <module name="Java" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="StringExample.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Test3" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="StringExample.Test3" />
+    <configuration name="StringBufferDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="StringExample.StringBufferDemo" />
       <module name="Java" />
       <extension name="coverage">
         <pattern>
@@ -230,11 +281,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.RemoveDuplicates" />
-        <item itemvalue="Application.PalindromeString" />
-        <item itemvalue="Application.ReverseString" />
-        <item itemvalue="Application.Test3" />
-        <item itemvalue="Application.Test1" />
+        <item itemvalue="Application.ReverseStringExample" />
+        <item itemvalue="Application.StringBufferDemo" />
+        <item itemvalue="Application.StringBuffer" />
+        <item itemvalue="Application.Main" />
+        <item itemvalue="Application.Abc" />
       </list>
     </recent_temporary>
   </component>
@@ -270,6 +321,15 @@
           <url>file://$PROJECT_DIR$/src/StringExample/GetCharacterAtindex.java</url>
           <line>4</line>
           <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/Exception/Student.java</url>
+          <line>29</line>
+          <properties class="Exception.Student" method="main">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="6" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
