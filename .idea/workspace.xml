@@ -67,6 +67,7 @@
     "Application.Company.executor": "Run",
     "Application.CompanyDetails.executor": "Run",
     "Application.ComparatorExample (1).executor": "Run",
+    "Application.ComparatorExample (2).executor": "Run",
     "Application.ComparatorExample.executor": "Run",
     "Application.CompareFloats.executor": "Run",
     "Application.CompareWithCharSequence.executor": "Run",
