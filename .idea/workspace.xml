@@ -5,7 +5,63 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="34f87148-9f31-43fd-a586-9ea0a5a82b41" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/out/production/Java/DefaultMethod/mahindra.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/FunctionalInterfaceExample/Main.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/FunctionalInterfaceExample/printable.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/HashMap/HashMapDemo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/HashSet/Test.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/Lambda/App.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/Lambda/Demo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/Lambda/Main.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/Lambda/Test.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/Lambda/ThreadDemo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/Ajit.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/Main$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/Main$2.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/Main.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/Main1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/Methods.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/MyInter.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/MyInterImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/RefDemo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/StreamMain1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/StreamObject.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/Students.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/Stuff.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/Test.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/Test1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/Java/StreamAPI/WorkInter.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/DefaultMethod/mahindra.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/FunctionalInterfaceExample/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/FunctionalInterfaceExample/printable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/HashMap/HashMapDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/HashSet/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Lambda/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Lambda/Demo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Lambda/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Lambda/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Lambda/ThreadDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/StreamAPI/Ajit.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/StreamAPI/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/StreamAPI/Main1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/StreamAPI/Methods.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/StreamAPI/MyInter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/StreamAPI/MyInterImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/StreamAPI/RefDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/StreamAPI/StreamMain1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/StreamAPI/StreamObject.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/StreamAPI/Students.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/StreamAPI/Stuff.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/StreamAPI/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/StreamAPI/Test1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/StreamAPI/WorkInter.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java/AccessModifiers/Student.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Java/AccessModifiers/Student.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java/Encapsulation/App.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java/Encapsulation/User.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Java/Encapsulation/User.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/AccessModifiers/Student.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/AccessModifiers/Student.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Encapsulation/App.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Encapsulation/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Encapsulation/User.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,195 +90,205 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.A.executor": "Run",
-    "Application.Abc.executor": "Run",
-    "Application.Addition.executor": "Debug",
-    "Application.Ajit.executor": "Run",
-    "Application.App.executor": "Run",
-    "Application.AreaOfCircle.executor": "Run",
-    "Application.ArrayAddition.executor": "Run",
-    "Application.ArrayAverage.executor": "Run",
-    "Application.ArrayListDemo.executor": "Run",
-    "Application.ArrayListDemo1.executor": "Run",
-    "Application.AscendingOrder.executor": "Run",
-    "Application.AsciiNumber.executor": "Run",
-    "Application.B (1).executor": "Run",
-    "Application.B.executor": "Run",
-    "Application.Bank.executor": "Run",
-    "Application.BankApp (1).executor": "Run",
-    "Application.BankApp (2).executor": "Run",
-    "Application.BankApp.executor": "Run",
-    "Application.BankSystem.executor": "Run",
-    "Application.Car.executor": "Run",
-    "Application.CarAnonymousComparator (1).executor": "Run",
-    "Application.CarAnonymousComparator (2).executor": "Run",
-    "Application.CarAnonymousComparator.executor": "Run",
-    "Application.CheckLeapYear.executor": "Run",
-    "Application.CheckPrimeNum2.executor": "Run",
-    "Application.CheckPrimeNumbers.executor": "Run",
-    "Application.CollectionDemo.executor": "Run",
-    "Application.CollectionDemo1.executor": "Run",
-    "Application.CollectionsDemo2.executor": "Run",
-    "Application.CollegeProgram.executor": "Run",
-    "Application.Company (1).executor": "Run",
-    "Application.Company.executor": "Run",
-    "Application.CompanyDetails.executor": "Run",
-    "Application.ComparatorExample (1).executor": "Run",
-    "Application.ComparatorExample (2).executor": "Run",
-    "Application.ComparatorExample.executor": "Run",
-    "Application.CompareFloats.executor": "Run",
-    "Application.CompareWithCharSequence.executor": "Run",
-    "Application.Constructor.Main.executor": "Run",
-    "Application.ConstructorDemo.executor": "Run",
-    "Application.CopyArrayElementsFromOtherArray.executor": "Run",
-    "Application.CountOfAllChar.executor": "Run",
-    "Application.Countdigits.executor": "Run",
-    "Application.CustomArrayList.executor": "Run",
-    "Application.CustomArrayList1.executor": "Run",
-    "Application.DeadlockExample.executor": "Run",
-    "Application.DecrementOperator.executor": "Run",
-    "Application.Demo.executor": "Run",
-    "Application.Divison.executor": "Run",
-    "Application.Dog.executor": "Run",
-    "Application.DriveOrNotDrive.executor": "Run",
-    "Application.DuplicateNumbers.executor": "Run",
-    "Application.Employee.executor": "Run",
-    "Application.EvenOdd1.executor": "Run",
-    "Application.EvenOrOdd.executor": "Run",
-    "Application.Example.executor": "Run",
-    "Application.Example1.executor": "Run",
-    "Application.FactorialNumber.executor": "Run",
-    "Application.FileDemo.executor": "Run",
-    "Application.FileDemo1.executor": "Run",
-    "Application.FindCountOfAllChar.executor": "Run",
-    "Application.FirstOperatorProgram.executor": "Run",
-    "Application.ForLoopTable.executor": "Run",
-    "Application.ForLoops1to100Num.executor": "Run",
-    "Application.ForLoopsStar.executor": "Run",
-    "Application.ForLoopsprintNum.executor": "Run",
-    "Application.ForLoopssum.executor": "Run",
-    "Application.GetCharacterAtindex.executor": "Run",
-    "Application.GetUnicodeAtIndex.executor": "Run",
-    "Application.HelloWorld.executor": "Run",
-    "Application.Hierarchical.executor": "Run",
-    "Application.HowToAccessMethodsUsingObject.executor": "Run",
-    "Application.InheritanceUse.executor": "Run",
-    "Application.Instagram.executor": "Run",
-    "Application.InterfaceRule (1).executor": "Run",
-    "Application.InterfaceRule.executor": "Run",
-    "Application.IntroToConstructor.executor": "Run",
-    "Application.IntroToIfStatement.executor": "Run",
-    "Application.ItrDemo.executor": "Run",
-    "Application.JavaDeveloper.executor": "Run",
-    "Application.LargeThreeNum.executor": "Run",
-    "Application.LargestAndSmallestNum.executor": "Run",
-    "Application.LargestNumber.executor": "Run",
-    "Application.ListItrDemo.executor": "Run",
-    "Application.LogicalOperators.executor": "Run",
-    "Application.LoopsOfTheSum.executor": "Run",
-    "Application.Main.executor": "Run",
-    "Application.MethodsString.executor": "Run",
-    "Application.MoreOnMethodsCalling.executor": "Run",
-    "Application.MultiLevelInheritance.executor": "Run",
-    "Application.MultiLevelInheritanceExample.executor": "Run",
-    "Application.MyClass.executor": "Run",
-    "Application.NaturalNumbersSum.executor": "Run",
-    "Application.NumericPattern.executor": "Run",
-    "Application.OOPS1.executor": "Run",
-    "Application.Oops2.executor": "Run",
-    "Application.Operation.executor": "Run",
-    "Application.OperatorDemo.executor": "Run",
-    "Application.OverridingExample.Test.executor": "Run",
-    "Application.OverridingExample.executor": "Run",
-    "Application.PalindromeString.executor": "Run",
-    "Application.Percentage.executor": "Run",
-    "Application.Person.executor": "Run",
-    "Application.PositiveNegative.executor": "Run",
-    "Application.PowerValue.executor": "Run",
-    "Application.PrintAllElementsInArray.executor": "Run",
-    "Application.Property (1).executor": "Run",
-    "Application.Property (2).executor": "Run",
-    "Application.Property (3).executor": "Run",
-    "Application.Property (4).executor": "Run",
-    "Application.Property.executor": "Run",
-    "Application.RelationalOperators.executor": "Run",
-    "Application.RemoveDuplicates.executor": "Run",
-    "Application.ReverseNumber.executor": "Run",
-    "Application.ReverseString.executor": "Run",
-    "Application.ReverseStringExample.executor": "Run",
-    "Application.ReverseTrangle.executor": "Run",
-    "Application.School.executor": "Run",
-    "Application.Scooty.executor": "Run",
-    "Application.ShapeTest.executor": "Run",
-    "Application.SimpleExample.executor": "Run",
-    "Application.SingleInheritance.executor": "Run",
-    "Application.SingleInheritance3.executor": "Run",
-    "Application.SingleInheritance4.executor": "Run",
-    "Application.Son.executor": "Run",
-    "Application.SortArrayDescending.executor": "Run",
-    "Application.SortArrayElements.executor": "Run",
-    "Application.Square.executor": "Run",
-    "Application.StringBuffer.executor": "Run",
-    "Application.StringBufferDemo.executor": "Run",
-    "Application.StringFromArray.executor": "Run",
-    "Application.StringMethods.executor": "Run",
-    "Application.Student.executor": "Run",
-    "Application.StudentDetails.executor": "Run",
-    "Application.SubString.executor": "Run",
-    "Application.SumOfAllElementsOfArray.executor": "Run",
-    "Application.SumOfLoops.executor": "Run",
-    "Application.SwapString.executor": "Run",
-    "Application.Swapping2Numbers.executor": "Run",
-    "Application.SwitchCaseMonth.executor": "Run",
-    "Application.Test.executor": "Run",
-    "Application.Test1.executor": "Run",
-    "Application.Test2.executor": "Run",
-    "Application.Test3.executor": "Run",
-    "Application.Test4.executor": "Run",
-    "Application.TestSingleInheritance.executor": "Run",
-    "Application.TestSuper.executor": "Run",
-    "Application.ThisAndSuper (1).executor": "Run",
-    "Application.ThisAndSuper.executor": "Run",
-    "Application.ThreadOp.executor": "Run",
-    "Application.Trangle.executor": "Run",
-    "Application.Trangle1.executor": "Run",
-    "Application.TravelExample.executor": "Run",
-    "Application.TypesOfConstructors.executor": "Run",
-    "Application.UnicodePointsRangeCount.executor": "Run",
-    "Application.VariableWideningNarrowing.executor": "Run",
-    "Application.WhileLoopLargestNum.executor": "Run",
-    "Application.WhileLoopsOddNum.executor": "Run",
-    "Application.WriteDataIntoFile.executor": "Run",
-    "Application.Y.executor": "Run",
-    "Application.Zoology.executor": "Run",
-    "Application.child.executor": "Run",
-    "Application.main.executor": "Run",
-    "Application.test.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
-    "onboarding.tips.debug.path": "C:/Users/Jagdish/IdeaProjects/Java/src/Main.java",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "preferences.lookFeel"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.A.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Abc.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Addition.executor&quot;: &quot;Debug&quot;,
+    &quot;Application.Ajit.executor&quot;: &quot;Run&quot;,
+    &quot;Application.App.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AreaOfCircle.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ArrayAddition.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ArrayAverage.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ArrayListDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ArrayListDemo1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AscendingOrder.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AsciiNumber.executor&quot;: &quot;Run&quot;,
+    &quot;Application.B (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.B.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Bank.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BankApp (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.BankApp (2).executor&quot;: &quot;Run&quot;,
+    &quot;Application.BankApp.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BankSystem.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Car.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CarAnonymousComparator (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.CarAnonymousComparator (2).executor&quot;: &quot;Run&quot;,
+    &quot;Application.CarAnonymousComparator.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CheckLeapYear.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CheckPrimeNum2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CheckPrimeNumbers.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CollectionDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CollectionDemo1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CollectionsDemo2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CollegeProgram.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Company (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Company.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CompanyDetails.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ComparatorExample (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.ComparatorExample (2).executor&quot;: &quot;Run&quot;,
+    &quot;Application.ComparatorExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CompareFloats.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CompareWithCharSequence.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Constructor.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ConstructorDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CopyArrayElementsFromOtherArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CountOfAllChar.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Countdigits.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CustomArrayList.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CustomArrayList1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DeadlockExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DecrementOperator.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Demo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Divison.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Dog.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DriveOrNotDrive.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DuplicateNumbers.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Employee.executor&quot;: &quot;Run&quot;,
+    &quot;Application.EvenOdd1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.EvenOrOdd.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Example.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Example1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FactorialNumber.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FileDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FileDemo1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FindCountOfAllChar.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FirstOperatorProgram.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ForLoopTable.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ForLoops1to100Num.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ForLoopsStar.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ForLoopsprintNum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ForLoopssum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.GetCharacterAtindex.executor&quot;: &quot;Run&quot;,
+    &quot;Application.GetUnicodeAtIndex.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HashMapDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HelloWorld.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Hierarchical.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HowToAccessMethodsUsingObject.executor&quot;: &quot;Run&quot;,
+    &quot;Application.InheritanceUse.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Instagram.executor&quot;: &quot;Run&quot;,
+    &quot;Application.InterfaceRule (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.InterfaceRule.executor&quot;: &quot;Run&quot;,
+    &quot;Application.IntroToConstructor.executor&quot;: &quot;Run&quot;,
+    &quot;Application.IntroToIfStatement.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ItrDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.JavaDeveloper.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LargeThreeNum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LargestAndSmallestNum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LargestNumber.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ListItrDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LogicalOperators.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LoopsOfTheSum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MainOperation.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Methods.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MethodsString.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MoreOnMethodsCalling.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MultiLevelInheritance.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MultiLevelInheritanceExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MyClass.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NaturalNumbersSum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NumericPattern.executor&quot;: &quot;Run&quot;,
+    &quot;Application.OOPS1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Oops2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Operation.executor&quot;: &quot;Run&quot;,
+    &quot;Application.OperatorDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.OverridingExample.Test.executor&quot;: &quot;Run&quot;,
+    &quot;Application.OverridingExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PalindromeString.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Percentage.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Person.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PositiveNegative.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PowerValue.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PrintAllElementsInArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Property (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Property (2).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Property (3).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Property (4).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Property.executor&quot;: &quot;Run&quot;,
+    &quot;Application.RefDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.RelationalOperators.executor&quot;: &quot;Run&quot;,
+    &quot;Application.RemoveDuplicates.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReverseNumber.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReverseString.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReverseStringExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReverseTrangle.executor&quot;: &quot;Run&quot;,
+    &quot;Application.School.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Scooty.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ShapeTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SimpleExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SingleInheritance.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SingleInheritance3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SingleInheritance4.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Son.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SortArrayDescending.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SortArrayElements.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Square.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StreamAPI.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StreamAPI.Test.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StreamMain1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StreamObject.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StringBuffer.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StringBufferDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StringFromArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StringMethods.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Student.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StudentDetails.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SubString.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SumOfAllElementsOfArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SumOfLoops.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SwapString.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Swapping2Numbers.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SwitchCaseMonth.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Test.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Test1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Test2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Test3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Test4.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestSingleInheritance.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestSuper.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ThisAndSuper (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.ThisAndSuper.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ThreadDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ThreadOp.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Trangle.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Trangle1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TravelExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TypesOfConstructors.executor&quot;: &quot;Run&quot;,
+    &quot;Application.UnicodePointsRangeCount.executor&quot;: &quot;Run&quot;,
+    &quot;Application.VariableWideningNarrowing.executor&quot;: &quot;Run&quot;,
+    &quot;Application.WhileLoopLargestNum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.WhileLoopsOddNum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.WriteDataIntoFile.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Y.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Zoology.executor&quot;: &quot;Run&quot;,
+    &quot;Application.child.executor&quot;: &quot;Run&quot;,
+    &quot;Application.main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.test.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/Jagdish/IdeaProjects/Java/src/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="Exception" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.CarAnonymousComparator">
-    <configuration name="CarAnonymousComparator (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Collection.CarAnonymousComparator" />
+  <component name="RunManager" selected="Application.RefDemo">
+    <configuration name="Demo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="StreamAPI.Demo" />
       <module name="Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Collection.*" />
+          <option name="PATTERN" value="StreamAPI.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -230,12 +296,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="CarAnonymousComparator (2)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Collection.CarAnonymousComparator" />
+    <configuration name="Methods" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="StreamAPI.Methods" />
       <module name="Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Collection.*" />
+          <option name="PATTERN" value="StreamAPI.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -243,12 +309,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="CarAnonymousComparator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Collection.CarAnonymousComparator" />
+    <configuration name="RefDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="StreamAPI.RefDemo" />
       <module name="Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Collection.*" />
+          <option name="PATTERN" value="StreamAPI.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -256,12 +322,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ComparatorExample (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Collection.ComparatorExample" />
+    <configuration name="StreamMain1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="StreamAPI.StreamMain1" />
       <module name="Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Collection.*" />
+          <option name="PATTERN" value="StreamAPI.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -269,12 +335,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ComparatorExample (2)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Collection.ComparatorExample" />
+    <configuration name="StreamObject" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="StreamAPI.StreamObject" />
       <module name="Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Collection.*" />
+          <option name="PATTERN" value="StreamAPI.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -284,11 +350,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.CarAnonymousComparator" />
-        <item itemvalue="Application.CarAnonymousComparator (2)" />
-        <item itemvalue="Application.CarAnonymousComparator (1)" />
-        <item itemvalue="Application.ComparatorExample (2)" />
-        <item itemvalue="Application.ComparatorExample (1)" />
+        <item itemvalue="Application.RefDemo" />
+        <item itemvalue="Application.Methods" />
+        <item itemvalue="Application.StreamObject" />
+        <item itemvalue="Application.StreamMain1" />
+        <item itemvalue="Application.Demo" />
       </list>
     </recent_temporary>
   </component>

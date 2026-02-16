@@ -1,9 +1,14 @@
 package Encapsulation;
 
 public class User {
+    public int age;
     private String username;
     private String password;
     private String email;
+
+    public User(String ajit, int i) {
+    }
+
     public String getUsername()
     {
         return username;
